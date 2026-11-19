@@ -22,7 +22,7 @@ Updating Ruby is different depending on your OS and how you first installed it:
     - `brew upgrade rbenv ruby-build`
     - `rbenv install 4.0.10` (replace "4.0.10" with the most recent stable release number)
     - `rbenv global 4.0.10` (replace "4.0.10" with what ever version you just installed)
-- On Linux, first [update rbenv and ruby-build](https://collectionbuilder.github.io/cb-docs/docs/software/ruby_linux/#update-rbenv-and-ruby-build), then use rbenv to install the new version of Ruby and set it as the `global` version.
+- On Linux, first [update rbenv and ruby-build](https://collectionbuilder.github.io/cb-docs/docs/software/ruby_linux/#updating-ruby-on-linux), then use rbenv to install the new version of Ruby and set it as the `global` version.
 
 ## 2. Update Ruby Gems
 
